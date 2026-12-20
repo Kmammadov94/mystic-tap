@@ -5,45 +5,148 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy for Mystic Tap</title>
   <style>
-    :root { --bg: #0B0E17; --card: #131826; --border: #283048; --gold: #D4AF37; --text: #F5F0E6; --muted: #A8A295; }
+    :root {
+      --bg: #0B0E17;
+      --card: #131826;
+      --border: #283048;
+      --gold: #D4AF37;
+      --gold-dim: #A68A2B;
+      --text: #F5F0E6;
+      --muted: #A8A295;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 24px 16px 48px; }
-    main { max-width: 780px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; }
-    h1, h2 { color: var(--gold); }
-    h1 { margin: 0 0 8px; font-size: 1.75rem; }
-    h2 { margin: 26px 0 8px; font-size: 1.15rem; }
-    .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 20px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
-    a { color: var(--gold); }
-    footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; text-align: center; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      color: var(--gold);
+      font-size: 1.75rem;
+      letter-spacing: 0.4px;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      color: var(--gold);
+      font-size: 1.18rem;
+      letter-spacing: 0.2px;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.97rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: var(--gold);
+      text-decoration: underline;
+    }
+    .notice {
+      background: #1B2236;
+      border-left: 3px solid var(--gold);
+      padding: 12px 14px;
+      border-radius: 8px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
   </style>
 </head>
 <body>
   <main>
-    <h1>Privacy Policy for Mystic Tap</h1>
-    <p class="meta"><strong>Developer:</strong> SadPocket Games &nbsp;|&nbsp; <strong>Contact:</strong> sadpocketgames@gmail.com &nbsp;|&nbsp; <strong>Last Updated:</strong> December 20, 2026</p>
+    <header>
+      <h1>Privacy Policy for Mystic Tap</h1>
+      <p class="meta"><strong>App:</strong> Mystic Tap &nbsp;|&nbsp; <strong>Developer:</strong> SadPocket Games &nbsp;|&nbsp; <strong>Last Updated:</strong> December 20, 2026</p>
+    </header>
 
-    <p><strong>Entertainment Notice:</strong> Mystic Tap generates Tarot, Turkish Coffee Fal, and Fortune Cookie readings locally for entertainment and personal reflection only.</p>
+    <p class="notice">
+      <strong>Entertainment Notice:</strong> Mystic Tap generates Tarot, Turkish Coffee Fal, and Fortune Cookie readings locally on your device for entertainment and personal reflection only. It does not provide medical, legal, financial, or professional advice.
+    </p>
 
-    <h2>1. Local Storage &amp; No Developer Server</h2>
-    <p>Name, age, focus preferences, saved profiles, reading history/journal, daily limits, streaks, and the randomly generated local device ID (<code>device_uuid</code>) are stored strictly on your device using local storage and are never sent to any developer server. You can delete all local data by clearing the app's storage or uninstalling the app.</p>
+    <h2>1. 100% Local App Data (No Account / No Developer Server)</h2>
+    <p>
+      Mystic Tap does not require an account and does not operate any developer backend server. All user-entered and app-generated data—including your name, age, optional focus, saved profiles, reading history/journal, daily limits, streaks, and the randomly generated local device identifier (<code>device_uuid</code>)—are stored strictly on your device using local storage (SharedPreferences) and are never sent to any developer server.
+    </p>
+    <p>
+      You can delete all locally stored app data at any time by clearing the app's storage in your Android device settings or by uninstalling Mystic Tap.
+    </p>
 
-    <h2>2. Camera &amp; Coffee Cup Photos</h2>
-    <p>Camera access and Android Photo Picker selection are used solely when you choose to analyze a coffee cup photo. All image validation and analysis happen 100% on-device; photos are never uploaded or shared with third parties.</p>
+    <h2>2. Camera &amp; Coffee Cup Photos (Coffee Fal)</h2>
+    <p>
+      Camera access and photo selection (via the built-in Android Photo Picker) are used solely when you choose to analyze a coffee cup photo in the Coffee Fal tab. Image validation and visual pattern analysis occur 100% on-device. Your photos are never uploaded to our servers or shared with third parties.
+    </p>
 
-    <h2>3. Third-Party SDKs &amp; Advertising</h2>
+    <h2>3. Third-Party SDKs &amp; Data Collected Automatically</h2>
+    <p>
+      While Mystic Tap itself does not collect or store your personal data on any server, it integrates the following third-party services that may process limited technical data:
+    </p>
     <ul>
-      <li><strong>Google AdMob / Yandex Mobile Ads:</strong> Advertising SDKs may collect advertising identifiers (AD_ID), IP-based general location, ad interactions, and diagnostics, encrypted in transit (HTTPS/TLS). Manage consent in-app or in Android settings. See <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://yandex.com/legal/confidential/" rel="noopener noreferrer">Yandex's Privacy Policy</a>.</li>
-      <li><strong>Google ML Kit (On-Device Image Labeling):</strong> Images stay on-device. ML Kit may collect technical device metrics and non-unique per-installation identifiers for diagnostics (encrypted in transit).</li>
-      <li><strong>Google Play Billing:</strong> Processes in-app purchases and subscriptions directly through Google Play.</li>
+      <li>
+        <strong>Yandex Mobile Ads SDK:</strong> Used to display optional rewarded ads for non-VIP users. Yandex may collect and share device/advertising identifiers (such as the Android Advertising ID), IP address / general location, ad interaction data, and diagnostics for advertising, analytics, and fraud prevention. Data is encrypted in transit (HTTPS/TLS). You can manage consent via the in-app GDPR consent dialog, opt out of personalized ads in Android device settings, or upgrade to VIP to disable ads.
+        See <a href="https://yandex.com/legal/confidential/" rel="noopener noreferrer">Yandex's Privacy Policy</a>.
+      </li>
+      <li>
+        <strong>Google ML Kit (On-Device Image Labeling):</strong> Used strictly on-device to verify that a selected photo shows a cup or tableware. While photos stay on your device, Google ML Kit may collect technical device information, app performance metrics, and non-unique per-installation identifiers for diagnostics and usage analytics (encrypted in transit via HTTPS; not shared with third parties).
+        See <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.
+      </li>
+      <li>
+        <strong>Google Play Billing:</strong> Handles one-time read packs and monthly VIP subscriptions directly through Google Play. Mystic Tap does not collect or store your payment card details.
+      </li>
     </ul>
 
-    <h2>4. Children's Privacy</h2>
-    <p>Mystic Tap is not directed to children under 13 (or the minimum age in your jurisdiction) and does not knowingly collect personal data from children.</p>
+    <h2>4. Data Security &amp; Encryption</h2>
+    <p>
+      All personal app data remains locally on your device. Any network requests made by third-party SDKs (such as Yandex Mobile Ads telemetry/ad requests and Google ML Kit diagnostics) are encrypted in transit using HTTPS/TLS.
+    </p>
 
-    <h2>5. Contact</h2>
-    <p>For privacy inquiries or deletion questions, contact SadPocket Games at <a href="mailto:sadpocketgames@gmail.com">sadpocketgames@gmail.com</a>.</p>
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Mystic Tap is not directed to children under 13 (or the minimum age required in your jurisdiction), and we do not knowingly collect personal data from children.
+    </p>
 
-    <footer>&copy; 2026 SadPocket Games &middot; Mystic Tap</footer>
+    <h2>6. Your Rights (GDPR &amp; Deletion Requests)</h2>
+    <p>
+      Depending on your location (including under the GDPR), you may have rights to withdraw consent, access, or request deletion of data. In Mystic Tap:
+    </p>
+    <ul>
+      <li>You can withdraw or update ad consent via the in-app privacy prompt or Android advertising settings.</li>
+      <li>You can permanently delete all locally stored data by clearing the app's data or uninstalling Mystic Tap.</li>
+      <li>For privacy inquiries, contact <a href="mailto:sadpocketgames@gmail.com">sadpocketgames@gmail.com</a>.</li>
+    </ul>
+
+    <footer>
+      &copy; 2026 SadPocket Games &middot; Mystic Tap
+    </footer>
   </main>
 </body>
 </html>
